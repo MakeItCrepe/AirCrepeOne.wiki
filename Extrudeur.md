@@ -1,0 +1,3 @@
+- Principe de fonctionnement
+- Réservoir de pâte
+- Montage
