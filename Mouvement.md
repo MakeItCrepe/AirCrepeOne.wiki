@@ -1,0 +1,5 @@
+- Installation des axes, 
+- comment chacun est articulé/animé
+- Type de structure
+- Matériaux (rigidité)
+- Guidage 
