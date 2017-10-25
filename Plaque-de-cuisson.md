@@ -1,5 +1,3 @@
-# Plaque de cuisson
-
 ## Point à étudier
 * Matière
 * installation/Fixation
