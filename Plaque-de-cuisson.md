@@ -1,4 +1,4 @@
-## Point à étudier
+## Points à étudier
 * Matière
 * installation/Fixation
 * Régulation thermique
