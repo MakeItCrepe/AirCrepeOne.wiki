@@ -11,7 +11,7 @@
 	* Roulement en V sur rail façon truc de TheSFReader
 
 ## Proposition
-Au vu de nos capacité limité mais de nos contraintes budgétaire moindre, le système V-Slot semble intéressant.
+Au vu de nos capacités mécaniques limitées (pas d'outils de précision et peu d'expérience) mais de nos contraintes budgétaire moindre, le système V-Slot semble intéressant.
 
 | composant | solution proposée |
 |-----------|-------------------|
