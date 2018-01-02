@@ -1,3 +1,6 @@
+[[elec.png]]
+
+
 ### µC (microcontrôleur)
 Le microcontrôleur doit être un STM32F302C8T6 pour des raison de compatibilité avec le code existant (AX12, USB, flash ...).
 
